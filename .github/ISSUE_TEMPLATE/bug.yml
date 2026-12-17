@@ -1,0 +1,47 @@
+name: 反馈问题
+description: 报告收录、查找、共享或更新中遇到的问题
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这个页面对所有人公开。** 请用虚构示例。请勿附上截图、日志、账号、群名、真实路径、联系方式或原始文件。隐私请求与安全漏洞请勿在此提交。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 哪个功能
+      options:
+        - 自动收录或续收
+        - 查找或预览
+        - 日志与共享目录
+        - 安装或局域网更新
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 拾存和 Windows 版本
+      placeholder: 例如拾存 1.0，Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: situation
+    attributes:
+      label: 操作步骤和实际结果
+      placeholder: 例如选择一个示例群，完成收录后查找示例图片，结果列表为空。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 希望得到什么结果
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 提交前检查
+      options:
+        - label: 已检查标题和正文，未包含个人信息、聊天资料、日志或敏感附件。
+          required: true
