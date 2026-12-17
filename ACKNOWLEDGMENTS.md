@@ -2,7 +2,7 @@
 
 [返回拾存主页](README.md) · [下载第三方许可和版本清单](third-party-notices.zip)
 
-下方包内路径以解压后的目录为准。资料对应 Windows 测试构建 2026.12.12.5。
+下方包内路径以解压后的目录为准。资料对应 Windows 版拾存 1.0（2026.12.17.3）。
 
 感谢为拾存提供基础代码、工具和研究资料的作者、维护者与贡献者。下文区分了直接使用的组件、上游引用和设计参考。各项目保留其版权和适用的许可条款，项目名称用于说明来源。
 
@@ -19,7 +19,7 @@
 
 ## 运行环境与媒体处理
 
-感谢 [Python](https://www.python.org/)、[PyWinRT](https://github.com/pywinrt/pywinrt)、[OpenSSL](https://openssl-library.org/)、[SQLite](https://sqlite.org/)、[NumPy](https://numpy.org/)、[Pillow](https://python-pillow.org/)、[Pillow-Heif](https://github.com/bigcat88/pillow_heif)、[OpenCV](https://opencv.org/)、[FFmpeg](https://ffmpeg.org/)、[imageio-ffmpeg](https://github.com/imageio/imageio-ffmpeg)、[Zstandard](https://github.com/meta/zstd) 和其他依赖的贡献者。
+感谢 [Python](https://www.python.org/)、[PyWinRT](https://github.com/pywinrt/pywinrt)、[OpenSSL](https://openssl-library.org/)、[SQLite](https://sqlite.org/)、[NumPy](https://numpy.org/)、[Pillow](https://python-pillow.org/)、[pi-heif / Pillow-Heif](https://github.com/bigcat88/pillow_heif)、[OpenCV](https://opencv.org/)、[FFmpeg](https://ffmpeg.org/)、[imageio-ffmpeg](https://github.com/imageio/imageio-ffmpeg)、[Zstandard](https://github.com/meta/zstd) 和其他依赖的贡献者。
 
 This software is based in part on the work of the Independent JPEG Group.
 
@@ -27,7 +27,7 @@ This software is based in part on the work of the [FreeType Team](https://freety
 
 This software includes code from [XZ Utils](https://tukaani.org/xz/).
 
-依赖清单与许可原文（包内 `DEPENDENCIES.md`） 按 Windows 测试构建列出各组件。该构建包含采用 GPL 或 LGPL 的媒体组件，适用范围取决于具体二进制和组合方式。上游链接用于查阅项目与许可，不能替代相应版本的源码交付。
+许可包中的 DEPENDENCIES.md 列出依赖版本和许可，MEDIA-SOURCES.md 说明媒体库与替换方式。RUST-SUPPLEMENT.md 补充 19 项依赖的上游声明，含其他平台和构建依赖。
 
 ## 设计与开发参考
 
