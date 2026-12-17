@@ -2,9 +2,9 @@
 
 **趁文件还在，先存好。** 拾存把选定微信会话里的图片、视频和文件分类保存到电脑或 NAS。下次同事只发来一张聊天截图，你也能用它查找已经归档的原件。
 
-[![拾存 1.0 介绍动画，点击查看自动收录、截图查找和 NAS 共享演示](cover.png)](shicun-1.0.mp4)
+https://github.com/user-attachments/assets/5ae54689-ad9a-43b1-b9a0-91b26888c773
 
-**[▶ 观看 42 秒介绍动画](shicun-1.0.mp4)**　·　[下载视频](https://raw.githubusercontent.com/fengke4/Shicun/main/shicun-1.0.mp4)　·　[中文字幕](shicun-1.0.srt)
+**拾存 1.0 · 42 秒介绍动画**　·　[下载视频](https://raw.githubusercontent.com/fengke4/Shicun/main/shicun-1.0.mp4)　·　[中文字幕](shicun-1.0.srt)
 
 视频使用虚构会话演示操作，配有字幕、音乐和音效。拾存目前处于测试阶段，暂未提供公开安装包。
 
