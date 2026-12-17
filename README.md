@@ -8,7 +8,16 @@ https://github.com/user-attachments/assets/5ae54689-ad9a-43b1-b9a0-91b26888c773
 
 视频使用虚构会话演示操作，配有字幕、音乐和音效。
 
-安装包正在上传，下载入口将在文件校验完成后开放。
+## 下载与安装
+
+**[下载拾存 1.0](https://github.com/fengke4/Shicun/releases/tag/v1.0.0)**　·　免费使用 · Windows 10 / 11 x64
+
+- **直接安装** — 下载发行页中的 shicun-1.0-setup.exe，运行后按提示完成。已包含所需环境，无需另装 Python。已有用户先结束任务并退出软件，再升级。
+- **WorkBuddy 安装** — 下载同一发行页的 shicun-1.0-files.zip、WorkBuddy-install.ps1 和 install-manifest.json，放在同一目录，再把下方要求交给 WorkBuddy。已有安装请使用完整安装器升级。
+
+> 阅读安装脚本，按发行页 SHA256SUMS.txt 核对下载文件。先运行 WorkBuddy-install.ps1 -VerifyOnly，再运行 WorkBuddy-install.ps1。不要修改系统执行策略、不要覆盖已有安装；首次启动后由我确认本机微信账号和收录范围。
+
+安装器与脚本尚未数字签名。系统若阻止脚本，请选用完整安装器。请勿关闭系统安全保护。GitHub 自动生成的 Source code 压缩包只包含公开文档，不能用于安装。
 
 ## 从保存到找回
 
